@@ -17,6 +17,13 @@ services:
       - "6379:6379"
     volumes:
       - redis-data:/data
+  redis_exporter:
+    image: oliver006/redis_exporter
+    environment:
+      REDIS_ADDR: redis://redis:6379
+    depends_on:
+      - redis
+
   prometheus:
     image: prom/prometheus
     ports:

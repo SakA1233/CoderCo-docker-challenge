@@ -5,3 +5,7 @@ scrape_configs:
   - job_name: web
     static_configs:
       - targets: ["web:5005"]
+
+  - job_name: redis
+    static_configs:
+      - targets: ["redis_exporter:9121"]
