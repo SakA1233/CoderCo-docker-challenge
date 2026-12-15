@@ -1,0 +1,10 @@
+groups:
+  - name: monitoring
+    rules:
+      - alert: WebDown
+        expr: up{job="web"} == 0
+        for: 1m
+
+      - alert: RedisDown
+        expr: redis_up == 0
+        for: 1m
