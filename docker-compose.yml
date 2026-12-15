@@ -9,7 +9,7 @@ services:
       - redis
     environment:
       REDIS_HOST: redis
-      REDIS_PROT: 6379
+      REDIS_PORT: 6379
 
   redis:
     image: "redis:latest"
